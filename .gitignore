@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+SuSu_config.json
+SuSu_history.db
+*.exe
+dist/
+build/
+.env
+.venv
+venv/
+.DS_Store
